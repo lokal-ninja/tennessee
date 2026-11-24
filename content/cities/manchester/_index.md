@@ -1,6 +1,6 @@
 ---
 title: Manchester
 url: /manchester/
-latitude: 35.466
-longitude: -86.087
+latitude: 35.457
+longitude: -86.048
 ---
